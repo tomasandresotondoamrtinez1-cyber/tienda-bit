@@ -1,2 +1,3 @@
-# Tienda-bitttt
-casdasd
+# Tienda-bit
+Sitio de cobranza
+
